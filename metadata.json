@@ -1,0 +1,6 @@
+{
+  "name": "Data Packet Journey Visualizer",
+  "description": "Interactive network simulation illustrating data packet transport, latency, loss, retransmission, and reassembly with futuristic animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
